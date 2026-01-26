@@ -16,3 +16,7 @@ Tech Stack
 - Tkinter (GUI Framework)
 - time (for animation delay & timer)
 - random (for random puzzle selection)
+
+Output
+
+<img width="785" height="578" alt="Screenshot 2025-12-27 111325" src="https://github.com/user-attachments/assets/1b7b8acd-bcfb-4eb9-a99b-a3a593067703" />
